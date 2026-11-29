@@ -2,6 +2,11 @@
 
 Zed extension adding Cucumber/Gherkin syntax highlighting and LSP support.
 
+Working with Flutter's [`bdd_widget_test`](https://pub.dev/packages/bdd_widget_test)?
+[`flutter-bdd-zed`](https://github.com/lynicis/flutter-bdd-zed) is a standalone
+extension for those step files. It registers the **Gherkin** language as well, so
+install one of the two, not both.
+
 ## Prerequisites
 
 Install the language server globally with npm:
